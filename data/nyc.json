@@ -157,6 +157,18 @@
     "city": "nyc"
   },
   {
+    "id": "github-1477996931",
+    "title": "CodeAlpha DataVisualization",
+    "author": "@Ahmed-Elmasry1234",
+    "description": "Data story and interactive dashboard for New York Airbnb listings",
+    "category": "UTILITY",
+    "url": "https://github.com/Ahmed-Elmasry1234/CodeAlpha_DataVisualization",
+    "source": "github",
+    "date": "2026-11",
+    "likes": 0,
+    "city": "nyc"
+  },
+  {
     "id": "github-924394226",
     "title": "Motor vehicle collisions in New York City Tableau Dashboard",
     "author": "@Prasanthi55",
@@ -169,18 +181,6 @@
     "city": "nyc"
   },
   {
-    "id": "github-946658193",
-    "title": "Data Visualization Tableau",
-    "author": "@nbethala",
-    "description": "AirBnB New York City Rental Market - Data Visualization and dashboard using Tableau",
-    "category": "UTILITY",
-    "url": "https://github.com/nbethala/Data-Visualization-Tableau",
-    "source": "github",
-    "date": "2025-03",
-    "likes": 0,
-    "city": "nyc"
-  },
-  {
     "id": "github-1424343840",
     "title": "MTA Daily Ridership",
     "author": "@YOusefEhab-da",
@@ -188,7 +188,7 @@
     "category": "TRANSIT",
     "url": "https://github.com/YOusefEhab-da/MTA-Daily-Ridership",
     "source": "github",
-    "date": "2026-10",
+    "date": "2026-12",
     "likes": 0,
     "city": "nyc"
   },
