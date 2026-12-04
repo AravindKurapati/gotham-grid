@@ -73,6 +73,18 @@
     "city": "sf"
   },
   {
+    "id": "github-1482443628",
+    "title": "way2bay",
+    "author": "@prabakaranc98",
+    "description": "A field guide to San Francisco and the Bay Area from open data: map, data pipeline, frozen evals, and a Lab testing what LLMs know about Bay geography",
+    "category": "MAPS",
+    "url": "https://github.com/prabakaranc98/way2bay",
+    "source": "github",
+    "date": "2026-12",
+    "likes": 0,
+    "city": "sf"
+  },
+  {
     "id": "github-1444954558",
     "title": "Spirits",
     "author": "@rudrakshchaudhry",
