@@ -133,6 +133,18 @@
     "city": "sf"
   },
   {
+    "id": "github-1484601508",
+    "title": "DS620 SF311 Dashboard",
+    "author": "@evaxz",
+    "description": "DS620 Data Visualization project (Prince Musaid bin Abdulrahman University): San Francisco 311 response times, Power BI",
+    "category": "UTILITY",
+    "url": "https://github.com/evaxz/DS620-SF311-Dashboard",
+    "source": "github",
+    "date": "2026-12",
+    "likes": 0,
+    "city": "sf"
+  },
+  {
     "id": "github-1450547428",
     "title": "san francisco airline analysis",
     "author": "@sivarishiramesh-byte",
@@ -177,18 +189,6 @@
     "url": "https://github.com/harshidkoladara/crime-analytics-django-dashboard",
     "source": "github",
     "date": "2026-08",
-    "likes": 0,
-    "city": "sf"
-  },
-  {
-    "id": "github-975683438",
-    "title": "Crime Data Analysis",
-    "author": "@Kushagra-Sedwal",
-    "description": "Tableau dashboard for visualizing San Francisco crime data, identifying regional trends and hot spots with interactive filtering and geo-mapping.",
-    "category": "MAPS",
-    "url": "https://github.com/Kushagra-Sedwal/Crime-Data-Analysis",
-    "source": "github",
-    "date": "2025-04",
     "likes": 0,
     "city": "sf"
   }
