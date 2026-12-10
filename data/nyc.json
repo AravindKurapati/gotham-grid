@@ -1,13 +1,14 @@
 [
   {
-    "id": "github-955594304",
-    "title": "EquitableMapsProject",
-    "author": "@femmecubator",
-    "description": "We're excited to announce an upcoming hackathon centered around Equitable Mapping, where participants will collaborate to create innovative prototypes for maps that enhance the accessibility and usability of New York City's Open Data.",
+    "id": "github-1055875012",
+    "title": "Buffalo Projects",
+    "author": "@rhinehart514",
+    "description": "Free public map, open data and MCP server for Buffalo and Western New York jobs, events and organizations, updated daily from the original sources.",
     "category": "MAPS",
-    "url": "https://github.com/femmecubator/EquitableMapsProject",
+    "url": "https://buffaloprojects.com",
+    "sourceUrl": "https://github.com/rhinehart514/Buffalo-Projects",
     "source": "github",
-    "date": "2025-05",
+    "date": "2026-12",
     "likes": 0,
     "city": "nyc"
   },
@@ -45,6 +46,18 @@
     "sourceUrl": "https://github.com/rfranci52/place-finder",
     "source": "github",
     "date": "2026-11",
+    "likes": 0,
+    "city": "nyc"
+  },
+  {
+    "id": "github-955594304",
+    "title": "equitymap",
+    "author": "@femmecubator",
+    "description": "We're excited to announce an upcoming hackathon centered around Equitable Mapping, where participants will collaborate to create innovative prototypes for maps that enhance the accessibility and usability of New York City's Open Data.",
+    "category": "MAPS",
+    "url": "https://github.com/femmecubator/equitymap",
+    "source": "github",
+    "date": "2025-05",
     "likes": 0,
     "city": "nyc"
   },
