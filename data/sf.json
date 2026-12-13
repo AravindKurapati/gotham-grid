@@ -181,14 +181,14 @@
     "city": "sf"
   },
   {
-    "id": "github-1321557478",
-    "title": "crime analytics django dashboard",
-    "author": "@harshidkoladara",
-    "description": "A Django-based Crime Analytics dashboard integrating interactive FusionCharts visualizations for Indian crime statistics and a pre-trained machine learning model for San Francisco crime prediction.",
-    "category": "UTILITY",
-    "url": "https://github.com/harshidkoladara/crime-analytics-django-dashboard",
+    "id": "github-1493409746",
+    "title": "sf ford gobike bikeshare",
+    "author": "@anshengkuo",
+    "description": "Tableau dashboards on 18 months of Ford GoBike trips in San Francisco (Jul 2017–Jan 2019) — NIU data visualization course project, Spring 2019.",
+    "category": "ART",
+    "url": "https://github.com/anshengkuo/sf-ford-gobike-bikeshare",
     "source": "github",
-    "date": "2026-08",
+    "date": "2026-12",
     "likes": 0,
     "city": "sf"
   }
